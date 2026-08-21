@@ -14,7 +14,7 @@ const ShowHideText = () => {
           {isVisible ? <h2 className="visible-text">Hello React</h2> : <div className="placeholder-box">Text Hidden</div>}
         </div>
         <button className="btn btn-secondary" onClick={() => setIsVisible(!isVisible)}>
-          {isVisible ? "Hide Text" : "Show Text"}
+          Show/Hide
         </button>
       </div>
     </div>
