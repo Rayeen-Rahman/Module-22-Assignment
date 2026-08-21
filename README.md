@@ -41,8 +41,8 @@ module22_assignment/
 - Focuses the input element programmatically when the button is clicked.
 
 ### 5. Working with Object (`WorkingWithObject.jsx`)
-- Defines an initial user state object: `{ name: "Monib", age: 25 }`.
-- Updates the name to "Sharif Monib Rahman" using the **spread operator** (`...user`) to ensure immutable state updates.
+- Defines an initial user state object: `{ name: "Rayeen", age: 25 }`.
+- Updates the name to "Rayeen Rahman" using the **spread operator** (`...user`) to ensure immutable state updates.
 
 ### 6. useEffect Hook (`WelcomeEffect.jsx`)
 - Displays the text **"Welcome to React"**.

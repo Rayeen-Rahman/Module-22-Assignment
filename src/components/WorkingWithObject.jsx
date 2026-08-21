@@ -2,7 +2,7 @@ import { useState } from "react";
 
 const WorkingWithObject = () => {
   const [user, setUser] = useState({
-    name: "Monib",
+    name: "Rayeen",
     age: 25,
   });
 
@@ -10,14 +10,14 @@ const WorkingWithObject = () => {
     // Requirements: Use spread operator to update the object
     setUser({
       ...user,
-      name: "Sharif Monib Rahman",
+      name: "Rayeen Rahman",
     });
   };
 
   const handleReset = () => {
     setUser({
       ...user,
-      name: "Monib",
+      name: "Rayeen",
     });
   };
 
